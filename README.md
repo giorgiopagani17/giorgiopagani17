@@ -1,76 +1,113 @@
-# 👋 Hi, I'm Giorgio Pagani
+<div align="center">
 
-### Sofware Developer
+<img src="./header.svg" width="100%" alt="Giorgio Pagani, Software Developer" />
 
-I'm a developer focused on building modern, responsive and user-friendly web and mobile applications.
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=3B82F6&center=true&vCenter=true&width=600&lines=Hi+there+%F0%9F%91%8B;I+build+web+%26+mobile+apps;React+%E2%80%A2+React+Native+%E2%80%A2+Vue+%E2%80%A2+Angular;Clean%2C+reusable%2C+maintainable+code" alt="I build web and mobile apps with React, React Native, Vue and Angular" />
 
-I have professional experience with **React, React Native, Vue.js and Angular**, as well as Back-End technologies such as **Node.js, NestJS and Go**.
+<br />
 
----
+[![Portfolio](https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=googlechrome&logoColor=white)](https://www.giorgiopagani.com/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/giorgio-pagani-5ab4b42b1/)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:giorgiopagani.tech@gmail.com)
 
-## 🛠️ Technologies & Tools
+## 👨‍💻 About Me
 
-### Front-End
+I'm a developer focused on building **modern, responsive and user-friendly** web and mobile applications.
 
-* React
-* React Native
-* Vue.js
-* Angular
-* JavaScript
-* TypeScript
-* HTML5
-* CSS3 / SCSS
-
-### Back-End
-
-* Node.js
-* NestJS
-* Go
-* Python
-* PHP
-* REST APIs
-
-### Tools & Technologies
-
-* Git / GitHub
-* Docker
-* AWS
-* NPM
-* Yarn
-* Firebase
-* MySQL
-* MongoDB
-* Figma / Canva
-* WordPress / Elementor
-
----
+I have professional experience with **React, React Native, Vue.js and Angular**,<br />
+as well as back-end technologies such as **Node.js, NestJS and Go**.
 
 ## 🚀 What I Do
 
-* 🌐 Develop modern and responsive web applications
-* 📱 Build cross-platform mobile applications with React Native
-* 🎨 Create reusable UI components and design systems
-* 🔌 Integrate REST APIs and external services
-* ⚙️ Work with Back-End services and databases
-* 📦 Develop and maintain reusable libraries and NPM packages
-* 🧩 Troubleshoot and improve existing applications
+<table>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <h3>🌐 Web Apps</h3>
+      <p>Modern, responsive web applications.</p>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <h3>📱 Mobile Apps</h3>
+      <p>Cross-platform apps with React Native.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <h3>🎨 Design Systems</h3>
+      <p>Reusable UI components and design systems.</p>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <h3>📦 Libraries</h3>
+      <p>Reusable libraries and NPM packages.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <h3>🔌 APIs &amp; Back-End</h3>
+      <p>REST APIs, external services and databases.</p>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <h3>🧩 Troubleshooting</h3>
+      <p>Fixing and improving existing applications.</p>
+    </td>
+  </tr>
+</table>
 
----
+## 🛠️ Tech Stack
+
+<table>
+  <tr><th width="900">🎨 Front-End</th></tr>
+  <tr>
+    <td align="center">
+      <br />
+      <img src="https://skillicons.dev/icons?i=react,vue,angular,js,ts,html,css,sass&perline=8" alt="React, Vue.js, Angular, JavaScript, TypeScript, HTML5, CSS3, SCSS" />
+      <br /><br />
+      <img src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React Native" />
+      <br /><br />
+    </td>
+  </tr>
+</table>
+
+<table>
+  <tr><th width="900">⚙️ Back-End</th></tr>
+  <tr>
+    <td align="center">
+      <br />
+      <img src="https://skillicons.dev/icons?i=nodejs,nestjs,go,python,php&perline=8" alt="Node.js, NestJS, Go, Python, PHP" />
+      <br /><br />
+      <img src="https://img.shields.io/badge/REST_APIs-2563EB?style=for-the-badge" alt="REST APIs" />
+      <br /><br />
+    </td>
+  </tr>
+</table>
+
+<table>
+  <tr><th width="900">🧰 Tools, Cloud &amp; Databases</th></tr>
+  <tr>
+    <td align="center">
+      <br />
+      <img src="https://skillicons.dev/icons?i=git,github,docker,aws,npm,yarn,firebase,mysql,mongodb,figma,wordpress&perline=6" alt="Git, GitHub, Docker, AWS, NPM, Yarn, Firebase, MySQL, MongoDB, Figma, WordPress" />
+      <br /><br />
+      <img src="https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge" alt="Canva" />
+      <img src="https://img.shields.io/badge/Elementor-92003B?style=for-the-badge&logo=elementor&logoColor=white" alt="Elementor" />
+      <br /><br />
+    </td>
+  </tr>
+</table>
 
 ## 📂 Featured Projects
 
-I enjoy working on projects that combine **UX/UI, Front-End development and mobile technologies**, with a focus on clean, reusable and maintainable code.
+I enjoy working on projects that combine **UX/UI, front-end development and mobile technologies**,<br />
+with a focus on clean, reusable and maintainable code.
 
-Check out my repositories below to see some of my work.
+👇 Check out my pinned repositories below to see some of my work.
 
----
+## 📫 Let's Connect
 
-## 📫 Contact
+Have a project in mind or just want to say hi?<br />
+**[Drop me an email](mailto:giorgiopagani.tech@gmail.com)** or visit **[giorgiopagani.com](https://www.giorgiopagani.com/)**
 
-* 📧 **Email:** [giorgiopagani.tech@gmail.com](mailto:giorgiopagani.tech@gmail.com)
-* 💼 **LinkedIn:** [Giorgio Pagani](https://www.linkedin.com/in/giorgio-pagani-5ab4b42b1/)
-* 🌐 **Portfolio:** [giorgiopagani.com](https://www.giorgiopagani.com/)
+⭐ *Feel free to explore my repositories and projects!*
 
----
+<img src="./footer.svg" width="100%" alt="Thanks for visiting" />
 
-⭐ Feel free to explore my repositories and projects!
+</div>
