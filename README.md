@@ -99,7 +99,7 @@ as well as back-end technologies such as **Node.js, NestJS and Go**.
 I enjoy working on projects that combine **UX/UI, front-end development and mobile technologies**,<br />
 with a focus on clean, reusable and maintainable code.
 
-👇 Check out my pinned repositories below to see some of my work.
+Check out my pinned repositories below to see some of my work.
 
 ## 📫 Let's Connect
 
