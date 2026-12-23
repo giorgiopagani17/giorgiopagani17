@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./header.svg" width="100%" alt="Giorgio Pagani, Software Developer" />
+<img src="./header-v2.svg" width="100%" alt="Giorgio Pagani, Software Developer" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=8B7BD8&center=true&vCenter=true&width=600&lines=Hi+there+%F0%9F%91%8B;I+build+web+%26+mobile+apps;React+%E2%80%A2+React+Native+%E2%80%A2+Vue+%E2%80%A2+Angular;Clean%2C+reusable%2C+maintainable+code" alt="I build web and mobile apps with React, React Native, Vue and Angular" />
 
@@ -108,6 +108,6 @@ Have a project in mind or just want to say hi?<br />
 
 ⭐ *Feel free to explore my repositories and projects!*
 
-<img src="./footer.svg" width="100%" alt="Thanks for visiting" />
+<img src="./footer-v2.svg" width="100%" alt="Thanks for visiting" />
 
 </div>
